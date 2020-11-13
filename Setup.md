@@ -1,0 +1,1 @@
+I'm following [this guide](https://jfelix.info/blog/how-to-make-a-static-blog-with-next-js), but I'm not sure I need all the packages it's installing. 
