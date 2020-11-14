@@ -7,5 +7,3 @@ There were a lot of CSS-related packages I wasn't sure I'd need:
 - [Autoprefixer](https://github.com/postcss/autoprefixer): I think this just checks ["Can I Use?"](https://caniuse.com/) and converts our CSS to whatever the browser uses. 
 
 On second thought, I'll keep all of them. 
-
-Use some sort of beige background, white is too harsh. 
