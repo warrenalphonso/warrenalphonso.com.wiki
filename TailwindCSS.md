@@ -1,0 +1,3 @@
+# Responsive
+
+Tailwind supports four breakpoints out of the box: sm, md, lg, and xl. We can prefix *any* class with one of this followed by a colon: `md:flex` means apply `flex` at medium screen size *and above*. Tailwind does this to be mobile-friendly: just use `md:` for anything you want on any non-mobile screen. (Use unprefixed styles for mobile screens, then override them with breakpoint styles.)
