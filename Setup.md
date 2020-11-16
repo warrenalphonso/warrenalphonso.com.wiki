@@ -7,3 +7,5 @@ There were a lot of CSS-related packages I wasn't sure I'd need:
 - [Autoprefixer](https://github.com/postcss/autoprefixer): I think this just checks ["Can I Use?"](https://caniuse.com/) and converts our CSS to whatever the browser uses. 
 
 On second thought, I'll keep all of them. 
+
+Since I'm using MDX, it's much easier to dynamically import files (Next.js allow [this](https://nextjs.org/docs/advanced-features/dynamic-import)) when I want to inject JSX into a file. This means I should format frontmatter like [so](https://mdxjs.com/getting-started/#exports). Makes everything much cleaner, and I can drop `gray-matter` which is a pretty big npm package. 
